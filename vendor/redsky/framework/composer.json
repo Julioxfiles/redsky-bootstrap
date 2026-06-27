@@ -1,0 +1,25 @@
+{
+  "name": "redsky/framework",
+  "description": "Laravel-style Lightweight PHP framework",
+  "type": "library",
+  "license": "proprietary",
+  "authors": [
+    {
+      "name": "Julio Cesar Acosta Anzures",
+      "email": "julioacostaanzures@gmail.com"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "RedSky\\Framework\\": "src/"
+    },
+    "files": [
+      "src/Support/helpers.php"     
+    ]
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}

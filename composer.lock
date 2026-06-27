@@ -1,0 +1,67 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "5d80dc02a4b386b91b27a6993ed67014",
+    "packages": [
+        {
+            "name": "redsky/framework",
+            "version": "dev-main",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Julioxfiles/redsky-framework.git",
+                "reference": "8bd66005e02fff2790f8db824375cac32e7d0cc6"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Julioxfiles/redsky-framework/zipball/8bd66005e02fff2790f8db824375cac32e7d0cc6",
+                "reference": "8bd66005e02fff2790f8db824375cac32e7d0cc6",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.1"
+            },
+            "default-branch": true,
+            "type": "library",
+            "autoload": {
+                "files": [
+                    "src/Support/helpers.php"
+                ],
+                "psr-4": {
+                    "RedSky\\Framework\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "proprietary"
+            ],
+            "authors": [
+                {
+                    "name": "Julio Cesar Acosta Anzures",
+                    "email": "julioacostaanzures@gmail.com"
+                }
+            ],
+            "description": "Laravel-style Lightweight PHP framework",
+            "support": {
+                "issues": "https://github.com/Julioxfiles/redsky-framework/issues",
+                "source": "https://github.com/Julioxfiles/redsky-framework/tree/main"
+            },
+            "time": "2026-06-25T20:58:16+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "dev",
+    "stability-flags": {
+        "redsky/framework": 20
+    },
+    "prefer-stable": true,
+    "prefer-lowest": false,
+    "platform": {
+        "php": ">=8.1"
+    },
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
+}
