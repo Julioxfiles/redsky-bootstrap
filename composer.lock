@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "5d80dc02a4b386b91b27a6993ed67014",
+    "content-hash": "c161597d53ee15deec0d18b28f901edc",
     "packages": [
         {
             "name": "redsky/framework",
@@ -12,12 +12,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/Julioxfiles/redsky-framework.git",
-                "reference": "8bd66005e02fff2790f8db824375cac32e7d0cc6"
+                "reference": "0e12e2bf76fe00be46d7c81a254f1e5c723d3159"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Julioxfiles/redsky-framework/zipball/8bd66005e02fff2790f8db824375cac32e7d0cc6",
-                "reference": "8bd66005e02fff2790f8db824375cac32e7d0cc6",
+                "url": "https://api.github.com/repos/Julioxfiles/redsky-framework/zipball/0e12e2bf76fe00be46d7c81a254f1e5c723d3159",
+                "reference": "0e12e2bf76fe00be46d7c81a254f1e5c723d3159",
                 "shasum": ""
             },
             "require": {
@@ -30,7 +30,7 @@
                     "src/Support/helpers.php"
                 ],
                 "psr-4": {
-                    "RedSky\\Framework\\": "src/"
+                    "RedSky\\": "src/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -48,7 +48,7 @@
                 "issues": "https://github.com/Julioxfiles/redsky-framework/issues",
                 "source": "https://github.com/Julioxfiles/redsky-framework/tree/main"
             },
-            "time": "2026-06-25T20:58:16+00:00"
+            "time": "2026-06-28T00:01:18+00:00"
         }
     ],
     "packages-dev": [],
