@@ -11,7 +11,7 @@
   "autoload": {
     "psr-4": {
       "RedSky\\Bootstrap\\": "src/",
-      "RedSky\\Framework\\": "../redsky-framework/src/"
+      "RedSky\\": "../redsky-framework/src/"
     }
   },
 
