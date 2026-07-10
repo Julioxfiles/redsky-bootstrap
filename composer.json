@@ -1,17 +1,27 @@
 {
   "name": "redsky/bootstrap",
-  "description": "RedSky UI Bootstrap component library",
+  "description": "RedSky Bootstrap UI component library",
   "type": "library",
   "license": "proprietary",
+
   "require": {
     "php": ">=8.1",
-    "redsky/framework": "dev-main"
+    "redsky/view": "dev-main"
   },
+
+  "repositories": [
+    {
+      "type": "path",
+      "url": "../redsky-view",
+      "options": {
+        "symlink": true
+      }
+    }
+  ],
 
   "autoload": {
     "psr-4": {
-      "RedSky\\Bootstrap\\": "src/",
-      "RedSky\\": "../redsky-framework/src/"
+      "RedSky\\Bootstrap\\": "src/"
     }
   },
 
