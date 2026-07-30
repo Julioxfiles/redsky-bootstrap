@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c161597d53ee15deec0d18b28f901edc",
+    "content-hash": "5b5b462097b1a8af4602392fd657e27b",
     "packages": [
         {
             "name": "redsky/framework",
@@ -12,12 +12,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/Julioxfiles/redsky-framework.git",
-                "reference": "0e12e2bf76fe00be46d7c81a254f1e5c723d3159"
+                "reference": "ec6d0f3e17827710bad3aa3ad99a46c658327bda"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Julioxfiles/redsky-framework/zipball/0e12e2bf76fe00be46d7c81a254f1e5c723d3159",
-                "reference": "0e12e2bf76fe00be46d7c81a254f1e5c723d3159",
+                "url": "https://api.github.com/repos/Julioxfiles/redsky-framework/zipball/ec6d0f3e17827710bad3aa3ad99a46c658327bda",
+                "reference": "ec6d0f3e17827710bad3aa3ad99a46c658327bda",
                 "shasum": ""
             },
             "require": {
@@ -30,7 +30,7 @@
                     "src/Support/helpers.php"
                 ],
                 "psr-4": {
-                    "RedSky\\": "src/"
+                    "RedSky\\Framework\\": "src/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -48,14 +48,49 @@
                 "issues": "https://github.com/Julioxfiles/redsky-framework/issues",
                 "source": "https://github.com/Julioxfiles/redsky-framework/tree/main"
             },
-            "time": "2026-06-28T00:01:18+00:00"
+            "time": "2026-07-18T22:15:35+00:00"
+        },
+        {
+            "name": "redsky/view",
+            "version": "dev-main",
+            "dist": {
+                "type": "path",
+                "url": "../redsky-view",
+                "reference": "269f0dadadeb138d135572c9dffbda22c998d3d2"
+            },
+            "require": {
+                "php": ">=8.1",
+                "redsky/framework": "dev-main"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "RedSky\\View\\": "src/"
+                },
+                "files": [
+                    "src/Support/helpers.php"
+                ]
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Tests\\": "tests/"
+                }
+            },
+            "license": [
+                "proprietary"
+            ],
+            "description": "RedSky View Component Library",
+            "transport-options": {
+                "symlink": true,
+                "relative": true
+            }
         }
     ],
     "packages-dev": [],
     "aliases": [],
     "minimum-stability": "dev",
     "stability-flags": {
-        "redsky/framework": 20
+        "redsky/view": 20
     },
     "prefer-stable": true,
     "prefer-lowest": false,
